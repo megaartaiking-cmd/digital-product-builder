@@ -42,6 +42,20 @@ Build and launch a digital product from idea to first sale: validation, offer, o
 
 Creators, freelancers, developers, marketers and business owners who want professional results from AI without writing complex prompts from scratch.
 
+## 🧪 Worked Mini-Example
+
+Try: "I teach beginner spreadsheet skills to shop owners. Validate a $19 mini-course and draft the offer."
+
+A strong output should include, in this order:
+
+1. A one-line verdict with the riskiest assumption named.
+2. A 48-hour test: one post, one landing-page headline, and a pass/fail signup target.
+3. The offer stack, price anchor, and delivery format — before any full outline is written.
+
+If the output jumps straight to chapter titles, ask it to run validation first.
+
+---
+
 ## 🔗 More Free Skills by MegaArtAiKing
 
 - [Make Any AI Model 10x Smarter — Universal Brain Skill](https://github.com/megaartaiking-cmd/universal-ai-upgrade)
