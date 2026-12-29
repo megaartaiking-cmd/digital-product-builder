@@ -56,6 +56,18 @@ If the output jumps straight to chapter titles, ask it to run validation first.
 
 ---
 
+## 🧪 Before Launch: Buy Your Own Product
+
+Before announcing anything, walk the full buyer journey yourself exactly as a stranger would:
+
+1. **Land on the page cold** — is it obvious within a few seconds who the product is for and what outcome it promises?
+2. **Complete a test purchase** (or the closest equivalent your platform allows) and confirm payment, delivery email, and download/access all work.
+3. **Open every file** — check links, formatting, and that nothing references an older version, price, or bonus you removed.
+4. **Read the support path** — make sure a buyer who gets stuck can find how to contact you without hunting.
+5. **Check the promise against the product** — every claim on the sales page should be something the product actually delivers.
+
+Most launch-day support headaches come from broken delivery or mismatched expectations, not from the product itself. Ten minutes of testing prevents both.
+
 ## 🔗 More Free Skills by MegaArtAiKing
 
 - [Make Any AI Model 10x Smarter — Universal Brain Skill](https://github.com/megaartaiking-cmd/universal-ai-upgrade)
